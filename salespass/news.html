@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <title>salespass Newsページ</title>
+    <meta charset="UTF-8" />
+    <meta name="description" content="salespassのNewsページです" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/aos.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="js/aos.js" defer></script>
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <header class="header">
+      <div class="header-inner">
+        <div class="logo"><img src="images/logo.png" alt="" /></div>
+        <nav class="nav">
+          <ul>
+            <li><a href="servise.html">Servise</a></li>
+            <li><a href="partners.html">Partners</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <!-- ハンバーガー -->
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+
+      <!-- SPメニュー -->
+      <div class="sp-menu" id="spMenu">
+        <ul>
+          <li><a href="servise.html">Servise</a></li>
+          <li><a href="partners.html#">Partners</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+    <section class="under-top">
+      <div class="under-inner">
+        <h1>News</h1>
+        <p>お知らせ</p>
+      </div>
+    </section>
+    <article class="news news-under">
+      <div class="inner news-inner">
+        <ul class="news-ul">
+          <li class="news-content">
+            <a href="">
+              <span class="news-date">2024.12.15</span>
+              <span class="news-title">ペット業界で何をしたいの？（抽象）</span>
+              <span class="arrow"><span class="arrow-inner">→</span></span>
+            </a>
+          </li>
+          <li class="news-content">
+            <a href="">
+              <span class="news-date">2024.10.12</span>
+              <span class="news-title">なんで営業支援事業をやってるの？</span
+              ><span class="arrow"><span class="arrow-inner">→</span></span></a
+            >
+          </li>
+          <li class="news-content">
+            <a href=""
+              ><span class="news-date">2024.03.02</span>
+              <span class="news-title">株式会社シャマルってどんな会社？</span
+              ><span class="arrow"><span class="arrow-inner">→</span></span></a
+            >
+          </li>
+        </ul>
+      </div>
+      <a href="servise.html" class="cta news-cta"
+        ><span class="text">View More</span><span class="dot"></span
+      ></a>
+    </article>
+    <section class="contact">
+      <svg
+        class="svg-animate reverse bg-svg"
+        id="ribbon"
+        width="100%"
+        height="auto"
+        viewBox="0 0 1000 260"
+        preserveAspectRatio="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <defs>
+          <linearGradient id="metalHero" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#020617" />
+            <stop offset="25%" stop-color="#1e40af" />
+            <stop offset="50%" stop-color="#93c5fd" />
+            <stop offset="75%" stop-color="#1e40af" />
+            <stop offset="100%" stop-color="#020617" />
+          </linearGradient>
+
+          <mask id="reveal4">
+            <rect class="maskRect" width="0" height="260" fill="white" />
+          </mask>
+        </defs>
+
+        <g mask="url(#reveal4)">
+          <path
+            d="
+        M0 150
+        C300 20, 700 240, 1000 150
+        L1000 90
+        C700 180, 300 -10, 0 90
+        Z
+      "
+            fill="url(#metalHero)"
+          />
+        </g>
+      </svg>
+      <div class="inner">
+        <div class="contact-item" data-aos="fade-up">
+          <div class="contact-about">
+            <div class="title-common title-contact">
+              <p class="anim-text">
+                <span>C</span><span>o</span><span>n</span><span>t</span
+                ><span>a</span><span>c</span><span>t</span>
+              </p>
+              <h2 class="anim-text">
+                <span>お</span><span>問</span><span>い</span><span>合</span
+                ><span>わ</span><span>せ</span>
+              </h2>
+            </div>
+            <p class="contact-text">
+              まずはお気軽にお問い合わせください。<br />
+              回答フォーム、またはアプリから希望日時ご確認ください。
+            </p>
+          </div>
+          <a href="servise.html" class="cta contact-cta"
+            ><span class="text">Contact form</span><span class="dot"></span
+          ></a>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="inner">
+        <ul class="footer-main">
+          <li class="footer-img"><img src="images/white_logo.png" alt="" /></li>
+          <li>
+            <ul class="footer-sitemap">
+              <li class="sitemap-title">SITE MAP</li>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="servise.html">Servise</a></li>
+              <li><a href="partners.html">Partners</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </li>
+          <li>
+            <ul class="footer-address">
+              <li class="sitemap-title">ADDRESS</li>
+              <li>〒142-0041</li>
+              <li>東京都品川区戸越５丁目４−３ アズ品川ビル4F</li>
+              <li><a href="tel:080-7359-9407">080-7359-9407</a></li>
+              <li>
+                <a href="mailto:itaru-hatano@syamaru.com"
+                  >itaru-hatano@syamaru.com</a
+                >
+              </li>
+            </ul>
+          </li>
+        </ul>
+        <p class="footer-copy">&copy;SalesPass 2023</p>
+      </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/under.js" defer></script>
+  </body>
+</html>

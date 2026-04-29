@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <title>salespass topページ</title>
+    <meta charset="UTF-8" />
+    <meta name="description" content="salespassのトップページです" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/aos.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="js/aos.js" defer></script>
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    <div id="opening">
+      <div class="opening-inner">
+        <h1 class="opening-logo">
+          <img src="images/white_logo.png" alt="" />
+        </h1>
+      </div>
+    </div>
+    <header class="header" data-aos="fade-down">
+      <div class="header-inner">
+        <div class="logo">
+          <a href="index.html"><img src="images/logo.png" alt="" /></a>
+        </div>
+        <nav class="nav">
+          <ul>
+            <li><a href="servise.html">Servise</a></li>
+            <li><a href="partners.html">Partners</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <!-- ハンバーガー -->
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+
+      <!-- SPメニュー -->
+      <div class="sp-menu" id="spMenu">
+        <ul>
+          <li><a href="servise.html">Servise</a></li>
+          <li><a href="partners.html#">Partners</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+    <section class="top">
+      <div class="wave-wrap">
+        <svg
+          class="svg-animate"
+          viewBox="0 0 1440 400"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <defs>
+            <linearGradient
+              id="lineGradientBig"
+              x1="0%"
+              y1="0%"
+              x2="100%"
+              y2="0%"
+            >
+              <stop offset="0%" stop-color="#020617" />
+              <stop offset="35%" stop-color="#60a5fa" />
+              <stop offset="65%" stop-color="#1e3a8a" />
+              <stop offset="100%" stop-color="#020617" />
+            </linearGradient>
+            <mask id="reveal1" maskUnits="userSpaceOnUse">
+              <rect class="maskRect" width="0" height="400" fill="white" />
+            </mask>
+          </defs>
+          <g mask="url(#reveal1)">
+            <path
+              d="M0,200 
+         C300,0 600,400 900,200 
+         C1200,0 1440,200 1440,200"
+              fill="none"
+              stroke="url(#lineGradientBig)"
+              stroke-width="140"
+              stroke-linecap="round"
+            />
+          </g>
+        </svg>
+      </div>
+      <h1 class="fv-text" data-aos="fade-up">
+        <span>赤字はクビ、</span><span>黒字は継続</span><br />
+        <span>最終利益に直結する</span><span>営業支援を。</span>
+      </h1>
+      <span class="top-bg" data-aos="fade-up"
+        ><span class="top-text" data-aos="fade-up">
+          Sales support that directly drives final profit—termination if in the
+          red, continuation if in the black.
+        </span></span
+      >
+    </section>
+    <section class="top-under">
+      <div class="bg-text-slider">
+        <ul>
+          <li>Sales Pass</li>
+          <li>Sales Pass</li>
+          <li>Sales Pass</li>
+          <li>Sales Pass</li>
+          <li>Sales Pass</li>
+          <li>Sales Pass</li>
+          <li>Sales Pass</li>
+          <li>Sales Pass</li>
+        </ul>
+        <ul>
+          <li>Sales Pass</li>
+          <li>Sales Pass</li>
+          <li>Sales Pass</li>
+          <li>Sales Pass</li>
+          <li>Sales Pass</li>
+          <li>Sales Pass</li>
+          <li>Sales Pass</li>
+          <li>Sales Pass</li>
+        </ul>
+      </div>
+    </section>
+    <section class="servise">
+      <div class="inner servise-inner">
+        <div class="title-common title-center">
+          <p class="text anim-text">
+            <span>S</span><span>e</span><span>r</span><span>v</span
+            ><span>i</span><span>s</span><span>e</span>
+          </p>
+          <h2 class="anim-text">
+            <span>事</span><span>業</span><span>紹</span><span>介</span>
+          </h2>
+        </div>
+        <div class="servise-item anim-img" data-aos="fade-up">
+          <div class="servise-image anim-img-inner">
+            <img src="images/DSC08967.jpg" alt="" />
+            <div class="mask"></div>
+          </div>
+          <div class="servise-content">
+            <div class="servise-content-inner">
+              <span class="servise-title-jp">営業代行事業</span>
+              <h3 class="servise-title-en">Sales Pass</h3>
+              <p>
+                【賢い事から泥臭い事まで】<br />戦略立案（コンサル）だけで終わらず、仮説を自社で実行まで行います。現場の泥臭さと賢いコンサルを両軸で実証してから、貴社、正社員へ内製化支援致します。
+              </p>
+              <a href="servise.html" class="cta servise-cta"
+                ><span class="text">View More</span><span class="dot"></span
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="ribbon">
+      <svg
+        class="svg-animate reverse"
+        width="100%"
+        height="auto"
+        viewBox="0 0 1000 260"
+        preserveAspectRatio="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <defs>
+          <linearGradient id="metalHero" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#020617" />
+            <stop offset="25%" stop-color="#1e40af" />
+            <stop offset="50%" stop-color="#93c5fd" />
+            <stop offset="75%" stop-color="#1e40af" />
+            <stop offset="100%" stop-color="#020617" />
+          </linearGradient>
+
+          <mask id="reveal2">
+            <rect class="maskRect" width="0" height="260" fill="white" />
+          </mask>
+        </defs>
+
+        <g mask="url(#reveal2)">
+          <path
+            d="
+        M0 150
+        C300 20, 700 240, 1000 150
+        L1000 90
+        C700 180, 300 -10, 0 90
+        Z
+      "
+            fill="url(#metalHero)"
+          />
+        </g>
+      </svg>
+    </section>
+    <section class="partners">
+      <div class="title-common title-center">
+        <p class="anim-text">
+          <span>P</span><span>a</span><span>r</span><span>t</span><span>n</span
+          ><span>e</span><span>r</span><span>s</span>
+        </p>
+        <h2 class="anim-text">
+          <span>取</span><span>引</span><span>先</span><span>企</span
+          ><span>業</span>
+        </h2>
+      </div>
+      <div class="partners-bg-text-slider">
+        <ul>
+          <li>
+            <a href="https://zeku.co.jp"
+              ><img src="images/zeku_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://robotstart.co.jp"
+              ><img src="images/robotstart_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://optage.co.jp/"
+              ><img src="images/optage_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://cas.softbank.jp"
+              ><img src="images/sbcands_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://pasona-jobhub.co.jp/"
+              ><img src="images/pasonajobhub_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://www.acejimki.co.jp/"
+              ><img src="images/acejimki_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://www.takasui.co.jp"
+              ><img src="images/takasui_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://willows.co.jp"
+              ><img src="images/willows_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://connecto-data.com/"
+              ><img src="images/connectodata_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://www.cybernet.co.jp"
+              ><img src="images/cybernet_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://www.informetis.com/"
+              ><img src="images/informetis_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://reabroad.co.jp"
+              ><img src="images/reabroad_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://buzzsp.net/"
+              ><img src="images/bs_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://neo-work.net/"
+              ><img src="images/nw_logo.png" alt=""
+            /></a>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <a href="https://zeku.co.jp"
+              ><img src="images/zeku_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://robotstart.co.jp"
+              ><img src="images/robotstart_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://optage.co.jp/"
+              ><img src="images/optage_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://cas.softbank.jp"
+              ><img src="images/sbcands_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://pasona-jobhub.co.jp/"
+              ><img src="images/pasonajobhub_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://www.acejimki.co.jp/"
+              ><img src="images/acejimki_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://www.takasui.co.jp"
+              ><img src="images/takasui_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://willows.co.jp"
+              ><img src="images/willows_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://connecto-data.com/"
+              ><img src="images/connectodata_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://www.cybernet.co.jp"
+              ><img src="images/cybernet_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://www.informetis.com/"
+              ><img src="images/informetis_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://reabroad.co.jp"
+              ><img src="images/reabroad_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://buzzsp.net/"
+              ><img src="images/bs_logo.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://neo-work.net/"
+              ><img src="images/nw_logo.png" alt=""
+            /></a>
+          </li>
+        </ul>
+      </div>
+      <a href="partner.html" class="cta partner-cta"
+        ><span class="text">View More</span><span class="dot"></span
+      ></a>
+    </section>
+    <section class="policy">
+      <div class="inner">
+        <div class="title-local title-center">
+          <p class="anim-text">
+            <span>A</span><span>b</span><span>o</span><span>u</span
+            ><span>t</span>
+          </p>
+          <h2 class="anim-text">
+            <span>会</span><span>社</span><span>概</span><span>要</span>
+          </h2>
+        </div>
+        <p class="policy-text">
+          <span>「月収50万円以上利益を上げられる人材を増やす」</span
+          ><span>弊社は、事業を通じて、働く会社や場所にとらわれず、</span
+          ><span
+            >地方で稼げる人材の育成を推進することを理念に掲げております。</span
+          ><span
+            >月収50万円は、一般的に家庭を築くために必要な水準であると定義しています。</span
+          ><span>弊社は、メンバーの月収を50万円以上に引き上げ、</span>
+          <span>その人材が地方で生活できる状態を実現することを目指します。</span
+          ><span
+            >同時に、弊社の人材を通じて、クライアントに対しても月50万円以上の利益を創出できる体制を構築します。</span
+          ><span
+            >この理念のもと事業を拡大していくことで、地方の法人および個人の経済的自立を促進し、</span
+          ><span>ひいては日本全体の国力向上につながると考えております。</span
+          ><span
+            >また、地方にこだわる理由は、明確な介在価値があるためです。</span
+          ><span
+            >地方には魅力を感じているものの、「仕事がない」「年収が下がる」といった理由で</span
+          >
+          <span>移住や定住を断念するケースが多く存在します。</span>
+          <span
+            >これらの課題に対し、弊社の事業を通じて解決できると考えております。</span
+          >
+        </p>
+
+        <a href="about.html" class="cta policy-cta"
+          ><span class="text">View More</span><span class="dot"></span
+        ></a>
+      </div>
+    </section>
+    <section class="leadership">
+      <div class="inner leadership-inner2">
+        <div class="leadership-inner">
+          <div class="leadership-item">
+            <div class="leadership-name">
+              <p class="leadership-title"><span>代表取締役</span></p>
+              <p class="leadername"><span>波田野達</span></p>
+            </div>
+            <div class="leadership-image" data-aos="fade-up">
+              <img src="images/watano_sama.png" alt="" />
+            </div>
+            <div class="leadership-text" data-aos="fade-up">
+              <p>
+                東証プライム上場企業にて営業領域の実務を体系的に掌握後、営業代行事業を立ち上げる。
+                「赤字なら解約、黒字なら継続」というシンプルな原則のもと、クライアントの利益創出に直結する営業支援を提供。
+                その結果、事業は連続年商300％成長を継続達成。
+                【賢さと泥臭さ】【感情と合理】の双方をバランスを保つ営業理論に基づき、再現性のある営業組織の構築を強みとする。
+              </p>
+            </div>
+          </div>
+          <a href="about.html" class="cta policy-cta"
+            ><span class="text">View More</span><span class="dot"></span
+          ></a>
+        </div>
+      </div>
+    </section>
+    <section>
+      <svg
+        class="svg-animate"
+        width="100%"
+        height="auto"
+        viewBox="0 0 1000 220"
+        preserveAspectRatio="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <defs>
+          <linearGradient id="metalBase" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#020617" />
+            <stop offset="25%" stop-color="#1e40af" />
+            <stop offset="50%" stop-color="#93c5fd" />
+            <stop offset="75%" stop-color="#1e40af" />
+            <stop offset="100%" stop-color="#020617" />
+          </linearGradient>
+          <mask id="reveal3">
+            <rect class="maskRect" width="0" height="220" fill="white" />
+          </mask>
+        </defs>
+
+        <!-- メイン -->
+        <g mask="url(#reveal3)">
+          <path
+            d="
+    M0 110
+    C300 240, 700 20, 1000 110
+    L1000 170
+    C700 80, 300 270, 0 170
+    Z
+  "
+            fill="url(#metalBase)"
+          />
+        </g>
+      </svg>
+    </section>
+    <article class="news">
+      <div class="inner news-inner">
+        <div class="title-common title-left">
+          <p class="anim-text">
+            <span>N</span><span>e</span><span>w</span><span>s</span>
+          </p>
+          <h2 class="anim-text">
+            <span>ニ</span><span>ュ</span><span>ー</span><span>ス</span>
+          </h2>
+        </div>
+        <ul class="news-ul" data-aos="fade-up">
+          <li class="news-content">
+            <a href="">
+              <span class="news-date">2024.12.15</span>
+              <span class="news-title">ペット業界で何をしたいの？（抽象）</span>
+              <span class="arrow"><span class="arrow-inner">→</span></span>
+            </a>
+          </li>
+          <li class="news-content">
+            <a href="">
+              <span class="news-date">2024.10.12</span>
+              <span class="news-title">なんで営業支援事業をやってるの？</span
+              ><span class="arrow"><span class="arrow-inner">→</span></span></a
+            >
+          </li>
+          <li class="news-content">
+            <a href=""
+              ><span class="news-date">2024.03.02</span>
+              <span class="news-title">株式会社シャマルってどんな会社？</span
+              ><span class="arrow"><span class="arrow-inner">→</span></span></a
+            >
+          </li>
+        </ul>
+      </div>
+      <a href="news.html" class="cta news-cta"
+        ><span class="text">View More</span><span class="dot"></span
+      ></a>
+    </article>
+    <section class="contact">
+      <svg
+        class="svg-animate reverse bg-svg"
+        id="ribbon"
+        width="100%"
+        height="auto"
+        viewBox="0 0 1000 260"
+        preserveAspectRatio="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <defs>
+          <linearGradient id="metalHero" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#020617" />
+            <stop offset="25%" stop-color="#1e40af" />
+            <stop offset="50%" stop-color="#93c5fd" />
+            <stop offset="75%" stop-color="#1e40af" />
+            <stop offset="100%" stop-color="#020617" />
+          </linearGradient>
+
+          <mask id="reveal4">
+            <rect class="maskRect" width="0" height="260" fill="white" />
+          </mask>
+        </defs>
+
+        <g mask="url(#reveal4)">
+          <path
+            d="
+        M0 150
+        C300 20, 700 240, 1000 150
+        L1000 90
+        C700 180, 300 -10, 0 90
+        Z
+      "
+            fill="url(#metalHero)"
+          />
+        </g>
+      </svg>
+      <div class="inner">
+        <div class="contact-item" data-aos="fade-up">
+          <div class="contact-about">
+            <div class="title-common title-contact">
+              <p class="anim-text">
+                <span>C</span><span>o</span><span>n</span><span>t</span
+                ><span>a</span><span>c</span><span>t</span>
+              </p>
+              <h2 class="anim-text">
+                <span>お</span><span>問</span><span>い</span><span>合</span
+                ><span>わ</span><span>せ</span>
+              </h2>
+            </div>
+            <p class="contact-text">
+              まずはお気軽にお問い合わせください。<br />
+              回答フォーム、またはアプリから希望日時ご確認ください。
+            </p>
+          </div>
+          <a href="contact.html" class="cta contact-cta"
+            ><span class="text">Contact form</span><span class="dot"></span
+          ></a>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="inner">
+        <ul class="footer-main">
+          <li class="footer-img"><img src="images/white_logo.png" alt="" /></li>
+          <li>
+            <ul class="footer-sitemap">
+              <li class="sitemap-title">SITE MAP</li>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="servise.html">Servise</a></li>
+              <li><a href="partners.html">Partners</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </li>
+          <li>
+            <ul class="footer-address">
+              <li class="sitemap-title">ADDRESS</li>
+              <li>〒142-0041</li>
+              <li>東京都品川区戸越５丁目４−３ アズ品川ビル4F</li>
+              <li><a href="tel:080-7359-9407">080-7359-9407</a></li>
+              <li>
+                <a href="mailto:itaru-hatano@syamaru.com"
+                  >itaru-hatano@syamaru.com</a
+                >
+              </li>
+            </ul>
+          </li>
+        </ul>
+        <p class="footer-copy">&copy;SalesPass 2023</p>
+      </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
