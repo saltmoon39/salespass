@@ -138,3 +138,9 @@ hamburger.addEventListener("click", () => {
   hamburger.classList.toggle("active");
   spMenu.classList.toggle("active");
 });
+document.addEventListener("DOMContentLoaded", function () {
+  const btn = document.querySelector(".wpforms-submit.send-cta");
+  if (btn) {
+    btn.innerHTML = '<span class="text">send</span><span class="dot"></span>';
+  }
+});
