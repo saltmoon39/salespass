@@ -13,7 +13,7 @@
     <div id="opening">
       <div class="opening-inner">
         <h1 class="opening-logo">
-          <img src="<?php echo get_template_directory_uri(); ?>/images/white_logo.webp" alt="salespass" />
+          <img src="<?php echo get_template_directory_uri(); ?>/images/white_logo.webp" alt="株式会社SalesPass（セールスパス）" />
         </h1>
       </div>
     </div>
@@ -22,13 +22,13 @@
       <div class="header-inner">
         <div class="logo">
           <a href="<?php echo esc_url(home_url('/')); ?>"
-            ><img src="<?php echo get_template_directory_uri()?>/images/logo.webp" alt="salespass"
+            ><img src="<?php echo get_template_directory_uri()?>/images/logo.webp" alt="株式会社SalesPass（セールスパス）"
           /></a>
         </div>
         <nav class="nav">
           <ul>
             <li><a href="<?php echo esc_url(home_url('/service/')); ?>">Service</a></li>
-            <li><a href="<?php echo esc_url(home_url('/partners/')); ?>">Partners</a></li>
+            <!-- <li><a href="<?php echo esc_url(home_url('/partners/')); ?>">Partners</a></li> -->
             <li><a href="<?php echo esc_url(home_url('/about/')); ?>">About</a></li>
             <li><a href="<?php echo esc_url(home_url('/news/')); ?>">News</a></li>
             <li><a href="<?php echo esc_url(home_url('/contact/')); ?>">Contact</a></li>
@@ -46,7 +46,7 @@
       <div class="sp-menu" id="spMenu">
         <ul>
           <li><a href="<?php echo esc_url(home_url('/service/')); ?>">Service</a></li>
-          <li><a href="<?php echo esc_url(home_url('/partners/')); ?>">Partners</a></li>
+          <!-- <li><a href="<?php echo esc_url(home_url('/partners/')); ?>">Partners</a></li> -->
           <li><a href="<?php echo esc_url(home_url('/about/')); ?>">About</a></li>
           <li><a href="<?php echo esc_url(home_url('/news/')); ?>">News</a></li>
           <li><a href="<?php echo esc_url(home_url('/contact/')); ?>">Contact</a></li>

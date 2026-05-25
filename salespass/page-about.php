@@ -14,7 +14,7 @@
               <p class="leadername"><span>波田野達</span></p>
             </div>
             <div class="leadership-image" data-aos="fade-up">
-              <img src="<?php echo get_template_directory_uri()?>/images/watano_sama.webp" alt="watano" />
+              <img src="<?php echo get_template_directory_uri()?>/images/watano_sama.webp" alt="波田野達" />
             </div>
             <div class="leadership-text" data-aos="fade-up">
               <p>
@@ -41,13 +41,27 @@
               class="leadership-image outsidedirector-image"
               data-aos="fade-up"
             >
-              <img src="<?php echo get_template_directory_uri()?>/images/kobayashi_sama.webp" alt="kobayashi" />
+              <img src="<?php echo get_template_directory_uri()?>/images/kobayashi_sama.webp" alt="小林竜大" />
             </div>
             <div class="leadership-name outsidedirector-name">
               <p class="leadership-title"><span>社外取締役</span></p>
               <p class="leadername"><span>小林竜大</span></p>
             </div>
           </div>
+          <div class="leadership-item">
+            <div class="leadership-name">
+              <p class="leadership-title"><span>営業部長</span></p>
+              <p class="leadername leadername3"><span>中辻瑛太郎</span></p>
+            </div>
+            <div class="leadership-image" data-aos="fade-up">
+              <img src="<?php echo get_template_directory_uri()?>/images/nakatsujisama.webp" alt="中辻瑛太郎" />
+            </div>
+            <div class="leadership-text" data-aos="fade-up">
+              <p>
+                光通信系企業にて10年にわたり、新規開拓営業に従事。大阪拠点責任者として30名規模の営業組織を統括。現場管理から数値改善、人材育成まで営業部門全体を掌握する。その後独立し、株式会社SalesPassへフリーランスとして参画。成長を求め大阪から単身で上京し、正社員として参画。泥臭い営業力を武器に実績を積み重ね、成果が評価され営業部長へ昇格。現在は、新規開拓から既存顧客の売上最大化まで、「攻め」の営業戦略・実行領域を統括している。
+              </p>
+            </div>
+          </div> 
         </div>
       </div>
     </section>

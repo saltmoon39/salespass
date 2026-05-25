@@ -1,10 +1,11 @@
 <?php
+
 function my_theme_setup() {
   add_theme_support('post-thumbnails');
   add_theme_support('title-tag'); 
 }
 add_action('after_setup_theme', 'my_theme_setup');
-
+// font,css,js setting
 function my_theme_assets() {
   wp_enqueue_style(
     'google-fonts',
@@ -30,3 +31,21 @@ function my_theme_assets() {
   );
 }
 add_action('wp_enqueue_scripts', 'my_theme_assets');
+// partners custom
+
+function create_post_type_partners() {
+    register_post_type( 'partners',
+        array(
+            'labels' => array(
+                'name' => __( '取引先企業' ),
+                'singular_name' => __( '取引先企業' )
+            ),
+            'public' => true,
+            'has_archive' => true, 
+            'menu_icon' => 'dashicons-groups', 
+            'supports' => array( 'title', 'thumbnail' ), 
+        )
+    );
+}
+add_action( 'init', 'create_post_type_partners' );
+;?>

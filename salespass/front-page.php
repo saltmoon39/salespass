@@ -140,7 +140,7 @@
       </svg>
     </section>
     <section class="partners">
-      <div class="title-common title-center">
+      <!-- <div class="title-common title-center">
         <p class="anim-text">
           <span>P</span><span>a</span><span>r</span><span>t</span><span>n</span
           ><span>e</span><span>r</span><span>s</span>
@@ -149,156 +149,41 @@
           <span>取</span><span>引</span><span>先</span><span>企</span
           ><span>業</span>
         </h2>
-      </div>
+      </div> -->
       <div class="partners-bg-text-slider">
-        <ul>
-          <li>
-            <a href="https://zeku.co.jp" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/zeku_logo.webp" alt="zeku"
-            /></a>
-          </li>
-          <li>
-            <a href="https://robotstart.co.jp" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/robotstart_logo.webp" alt="robotstart"
-            /></a>
-          </li>
-          <li>
-            <a href="https://optage.co.jp/" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/optage_logo.webp" alt="optage"
-            /></a>
-          </li>
-          <li>
-            <a href="https://cas.softbank.jp" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/sbcands_logo.webp" alt="cas"
-            /></a>
-          </li>
-          <li>
-            <a href="https://pasona-jobhub.co.jp/" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/pasonajobhub_logo.webp" alt="pasona"
-            /></a>
-          </li>
-          <li>
-            <a href="https://www.acejimki.co.jp/" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/acejimki_logo.webp" alt="acejimki"
-            /></a>
-          </li>
-          <li>
-            <a href="https://www.takasui.co.jp" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/takasui_logo.webp" alt="takusui"
-            /></a>
-          </li>
-          <li>
-            <a href="https://willows.co.jp" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/willows_logo.webp" alt="willows"
-            /></a>
-          </li>
-          <li>
-            <a href="https://connecto-data.com/" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/connectodata_logo.webp" alt="connecto"
-            /></a>
-          </li>
-          <li>
-            <a href="https://www.cybernet.co.jp" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/cybernet_logo.webp" alt="cybernet"
-            /></a>
-          </li>
-          <li>
-            <a href="https://www.informetis.com/" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/informetis_logo.webp" alt="informetis"
-            /></a>
-          </li>
-          <li>
-            <a href="https://reabroad.co.jp" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/reabroad_logo.webp" alt="readroad"
-            /></a>
-          </li>
-          <li>
-            <a href="https://buzzsp.net/" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/bs_logo.webp" alt="buzzsp"
-            /></a>
-          </li>
-          <li>
-            <a href="https://neo-work.net/" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/nw_logo.webp" alt="neowork"
-            /></a>
-          </li>
-        </ul>
-        <ul>
-          <li>
-            <a href="https://zeku.co.jp" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/zeku_logo.webp" alt="zeku"
-            /></a>
-          </li>
-          <li>
-            <a href="https://robotstart.co.jp" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/robotstart_logo.webp" alt="robotstart"
-            /></a>
-          </li>
-          <li>
-            <a href="https://optage.co.jp/" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/optage_logo.webp" alt="optage"
-            /></a>
-          </li>
-          <li>
-            <a href="https://cas.softbank.jp" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/sbcands_logo.webp" alt="cas"
-            /></a>
-          </li>
-          <li>
-            <a href="https://pasona-jobhub.co.jp/" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/pasonajobhub_logo.webp" alt="pasona"
-            /></a>
-          </li>
-          <li>
-            <a href="https://www.acejimki.co.jp/" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/acejimki_logo.webp" alt="acejimki"
-            /></a>
-          </li>
-          <li>
-            <a href="https://www.takasui.co.jp" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/takasui_logo.webp" alt="takasui"
-            /></a>
-          </li>
-          <li>
-            <a href="https://willows.co.jp" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/willows_logo.webp" alt="willows"
-            /></a>
-          </li>
-          <li>
-            <a href="https://connecto-data.com/" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/connectodata_logo.webp" alt="connecto"
-            /></a>
-          </li>
-          <li> 
-            <a href="https://www.cybernet.co.jp" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/cybernet_logo.webp" alt="cybernet"
-            /></a>
-          </li>
-          <li>
-            <a href="https://www.informetis.com/" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/informetis_logo.webp" alt="informetis"
-            /></a>
-          </li>
-          <li>
-            <a href="https://reabroad.co.jp" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/reabroad_logo.webp" alt="reabroad"
-            /></a>
-          </li>
-          <li>
-            <a href="https://buzzsp.net/" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/bs_logo.webp" alt="buzzsp"
-            /></a>
-          </li>
-          <li>
-            <a href="https://neo-work.net/" target="_blank" rel="noopener noreferrer"
-              ><img src="<?php echo get_template_directory_uri()?>/images/nw_logo.webp" alt="neowork"
-            /></a>
-          </li>
-        </ul>
-      </div>
-      <a href="<?php echo esc_url(home_url('/partners/')); ?>" class="cta partner-cta"
+    <?php
+    $args = array(
+        'post_type'      => 'partners',
+        'posts_per_page' => -1,
+        'orderby'        => 'menu_order',
+        'order'          => 'ASC'
+    );
+    $partner_query = new WP_Query($args);
+    
+    $list_items = '';
+    if ($partner_query->have_posts()) :
+        while ($partner_query->have_posts()) : $partner_query->the_post();
+            $logo = get_the_post_thumbnail(get_the_ID(), 'full', array('alt' => get_the_title()));
+            if ($logo) {
+                $list_items .= '<li>' . $logo . '</li>';
+            }
+        endwhile;
+        wp_reset_postdata();
+    endif;
+    ?>
+
+    <?php if ($list_items) : ?>
+      <ul>
+        <?php echo $list_items; ?>
+      </ul>
+      <ul>
+        <?php echo $list_items; ?>
+      </ul>
+    <?php endif; ?>
+  </div>
+      <!-- <a href="<?php echo esc_url(home_url('/partners/')); ?>" class="cta partner-cta"
         ><span class="text">View More</span><span class="dot"></span
-      ></a>
+      ></a> -->
     </section>
     <section class="policy">
       <div class="inner">
@@ -346,7 +231,7 @@
               <p class="leadername"><span>波田野達</span></p>
             </div>
             <div class="leadership-image" data-aos="fade-up">
-              <img src="<?php echo get_template_directory_uri()?>/images/watano_sama.webp" alt="watano" />
+              <img src="<?php echo get_template_directory_uri()?>/images/watano_sama.webp" alt="波田野達" />
             </div>
             <div class="leadership-text" data-aos="fade-up">
               <p>

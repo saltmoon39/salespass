@@ -19,7 +19,7 @@
         <div class="servisepage-image-item" data-aos="fade-up">
           <img src="<?php echo get_template_directory_uri()?>/images/servisepage-servise.webp" alt="serviseimage" />
           <h4>サービス</h4>
-          <p>売り上げが上がる</p>
+          <p>売れる商品</p>
         </div>
         <div class="servisepage-image-item" data-aos="fade-up">
           <img src="<?php echo get_template_directory_uri()?>/images/servisepage-hito.webp" alt="hitoimage" />
